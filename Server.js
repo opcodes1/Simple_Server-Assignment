@@ -3,17 +3,17 @@ const app = express();
 
 //Home route
 app.get('/home', (req, res)=>{
-    res.send("This is the home page")
+    res.send("Welcome to the home page")
 })
 
 //Contact route
 app.get('/contact-us', (req, res)=>{
-    res.send("Contact")
+    res.send("Contact us")
 });
 
 //About route
 app.get('/about',(req, res)=>{
-    res.send("about")
+    res.send("about us")
 })
 
 const port = 4444;
